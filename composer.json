@@ -2,7 +2,10 @@
     "name": "nyholm/psr7",
     "description": "A fast PHP7 implementation of PSR-7",
     "license": "MIT",
-    "keywords": ["psr-7", "psr-17"],
+    "keywords": [
+        "psr-7",
+        "psr-17"
+    ],
     "homepage": "https://tnyholm.se",
     "authors": [
         {
@@ -24,7 +27,7 @@
         "php-http/message-factory": "^1.0",
         "php-http/psr7-integration-tests": "^1.0",
         "http-interop/http-factory-tests": "^0.9",
-        "symfony/error-handler": "^4.4"
+        "symfony/error-handler": "^4.4 || ^7.4"
     },
     "provide": {
         "php-http/message-factory-implementation": "1.0",
